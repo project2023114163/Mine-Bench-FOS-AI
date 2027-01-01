@@ -1,3 +1,4 @@
+from pathlib import Path
 
 import os
 import joblib
@@ -8,7 +9,7 @@ import numpy as np
 # PATH CONFIGURATION
 # --------------------------------------------------
 
-PROJECT_DIR = "/content/Mine_Bench_FOS_AI"
+PROJECT_DIR = str(Path(__file__).resolve().parent.parent)
 
 MODEL_PATH = os.path.join(
     PROJECT_DIR,

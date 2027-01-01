@@ -1,3 +1,4 @@
+from pathlib import Path
 
 import os
 import joblib
@@ -5,7 +6,7 @@ import shap
 import pandas as pd
 import matplotlib.pyplot as plt
 
-PROJECT_DIR = "/content/Mine_Bench_FOS_AI"
+PROJECT_DIR = str(Path(__file__).resolve().parent.parent)
 
 MODEL_PATH = os.path.join(
     PROJECT_DIR,
