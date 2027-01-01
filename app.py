@@ -1,3 +1,4 @@
+from pathlib import Path
 
 import streamlit as st
 import pandas as pd
@@ -8,7 +9,7 @@ import os
 # PROJECT CONFIGURATION
 # --------------------------------------------------
 
-PROJECT_DIR = "/content/Mine_Bench_FOS_AI"
+PROJECT_DIR = str(Path(__file__).resolve().parent)
 
 if PROJECT_DIR not in sys.path:
     sys.path.insert(0, PROJECT_DIR)
