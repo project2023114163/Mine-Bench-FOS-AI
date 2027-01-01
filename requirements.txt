@@ -1,0 +1,14 @@
+streamlit
+pandas
+numpy
+joblib
+scikit-learn
+xgboost
+matplotlib
+plotly
+shap
+google-genai
+python-docx
+reportlab
+openpyxl
+kaleido
