@@ -1,0 +1,18 @@
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+secrets.toml
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Temporary files
+.ipynb_checkpoints/
+*.log
+.DS_Store
+
+# Virtual environments
+venv/
+.venv/
